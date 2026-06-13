@@ -3,20 +3,36 @@
 Gracias por probar Mimarido 💙. Esta es una versión beta: puede tener fallos.
 Cualquier cosa rara que veas, cuéntanosla.
 
-## Instalar en tu Android (2 minutos)
+---
 
-1. **Descarga el APK** desde tu móvil:
-   👉 [Descargar Mimarido (última versión)](https://github.com/Clinibot/mimarido-beta/releases/latest)
-   — toca el archivo `mimarido-…apk` que aparece en "Assets".
-2. Cuando termine la descarga, **toca el archivo** (barra de notificaciones o carpeta Descargas).
-3. Android te avisará de que la app no viene de Google Play:
-   - Si aparece **"Por tu seguridad, tu teléfono no puede instalar apps desconocidas de esta fuente"**, toca **Ajustes** → activa **"Permitir de esta fuente"** → vuelve atrás.
-   - En algunos móviles el ajuste se llama **"Instalar apps desconocidas"** u **"Orígenes desconocidos"** (Ajustes → Seguridad).
-4. Toca **Instalar** y luego **Abrir**.
-5. La primera vez, acepta el permiso de **micrófono** (Mimarido funciona por voz) y el de **notificaciones**.
+## ⭐ Instalar es muy fácil: 4 toques, 2 minutos
 
-> Si Google Play Protect pregunta, elige **"Instalar de todos modos"**. Es normal
-> en las betas que se instalan fuera de Google Play.
+> ### 📲 Guía con fotos, paso a paso → **[GUIA-INSTALACION.md](GUIA-INSTALACION.md)**
+> ### ▶️ Vídeo de 45 segundos → **[Ver instalación](https://github.com/Clinibot/mimarido-beta/releases/download/v1.0.0-beta.1/mimarido-instalacion.mp4)**
+>
+> Pensada para reenviar por WhatsApp. Incluye variantes para **Samsung**, **Xiaomi** y **Google/Pixel**.
+
+A mitad de la instalación, el móvil enseña un aviso de “seguridad”. **Es normal**: le
+pasa a todo el mundo al instalar una app que aún no está en la tienda. No es un virus.
+
+### Los 6 pasos
+
+1. **Toca el enlace** que te pasamos por WhatsApp. Se abre el navegador y empieza la descarga.
+2. Cuando termine (1–2 min), **toca “Abrir”** (o busca el archivo en *Descargas*).
+3. Saldrá un aviso de seguridad. **Es normal**: toca **“Ajustes”**.
+4. Activa **“Permitir de esta fuente”** (que se ponga en **verde**) y pulsa **atrás**.
+5. Toca **“Instalar”** y espera unos segundos.
+6. **¡Listo!** Toca **“Abrir”** y acepta el permiso de **micrófono** (Mimarido funciona por voz).
+
+> Si Google Play Protect pregunta, elige **“Instalar de todos modos”**.
+> En **Xiaomi** puede salir *“Comprobando seguridad…”* y hacerte esperar unos segundos: es normal.
+
+📖 **Las fotos de cada paso y las variantes por marca están en [GUIA-INSTALACION.md](GUIA-INSTALACION.md).**
+
+El enlace directo al archivo (`mimarido-v1.0.0-beta.1.apk`) está en la
+[última versión publicada](https://github.com/Clinibot/mimarido-beta/releases/latest).
+
+---
 
 ## Actualizar
 
